@@ -15,3 +15,6 @@ $2/8名, 2026-12-20 02:25 CST截止. entry.txt一句话已备.
 - [ ] Program writes dossier.json to MAKEFUN_OUTPUT_DIR/output (code packs)
 - [ ] Stop at Phantom signature page; user approves only. Any entry fee = stop.
 ![make.fun](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5.svg)
+
+[![make.fun](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+
